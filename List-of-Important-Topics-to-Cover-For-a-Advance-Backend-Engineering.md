@@ -1,7 +1,3 @@
----
-categories:
-- Learn
----
 # List of Important Topics to Cover For a Advance Backend Engineers  
 
 - Topics
